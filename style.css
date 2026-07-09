@@ -1,0 +1,23 @@
+body{
+font-family:Arial;
+display:flex;
+justify-content:center;
+margin-top:50px;
+}
+
+.calculator{
+display:grid;
+grid-template-columns:repeat(4,70px);
+gap:10px;
+}
+
+input{
+grid-column:span 4;
+height:40px;
+font-size:20px;
+}
+
+button{
+height:50px;
+font-size:18px;
+}
